@@ -1,0 +1,17 @@
+# 실제 계정 정보 (Channel secret, Channel access token, 방 ID)
+config.json
+
+# 실행 로그: 방 이름, 방 ID, 받은 파일 이름, PC 경로가 남는다
+*.log
+*.log.*
+
+# 개발 세션 기록과 내부 인계 메모 (계정 정보 포함)
+_history/
+HANDOFF.md
+
+# 설치 패키지 빌드 결과 (config.json이 그대로 들어간다)
+dist/
+
+__pycache__/
+*.pyc
+.DS_Store

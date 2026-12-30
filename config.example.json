@@ -1,0 +1,9 @@
+{
+  "channel_secret": "여기에 Channel secret을 붙여넣으세요",
+  "channel_access_token": "여기에 Channel access token (long-lived)을 붙여넣으세요",
+  "save_dir": "C:/Users/사용자이름/Documents/LINE_PDF",
+  "save_all_chats": true,
+  "allowed_chats": [],
+  "port": 8000,
+  "public_url": ""
+}
